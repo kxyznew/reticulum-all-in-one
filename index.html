@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reticulum All-in-One | KXYZ</title>
+  <meta name="description" content="KXYZ Reticulum All-in-One — an Ubuntu/WSL launcher and reference for Reticulum over the Parallel public TCP network.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">KXYZ<span> / RETICULUM</span></a>
+  <nav>
+    <a href="#install">Install</a>
+    <a href="#network">Network</a>
+    <a href="#tools">Tools</a>
+    <a href="#resources">Resources</a>
+    <a class="github" href="https://github.com/kxyznew/reticulum-all-in-one" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="eyebrow">OPEN-SOURCE • OFF-GRID • RETICULUM</div>
+    <h1>RETICULUM<br><span>ALL-IN-ONE</span></h1>
+    <p class="lead">
+      A clean Ubuntu/WSL control panel and reference for connecting a Reticulum node
+      to the Parallel public TCP network.
+    </p>
+    <div class="endpoint">
+      <span class="dot"></span>
+      <code>rns1.buildwithparallel.com:4242</code>
+      <button onclick="copyText('rns1.buildwithparallel.com:4242', this)">Copy</button>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="#install">Get Started</a>
+      <a class="btn" href="https://rmap.world/" target="_blank" rel="noopener">Open Reticulum Map ↗</a>
+    </div>
+  </section>
+
+  <section class="stats" id="network">
+    <div><strong>TCP CLIENT</strong><span>Outbound connection</span></div>
+    <div><strong>RETICULUM</strong><span>Cryptographic mesh networking</span></div>
+    <div><strong>UBUNTU / WSL</strong><span>Primary target environment</span></div>
+    <div><strong>NO CREDENTIALS</strong><span>Required by the launcher</span></div>
+  </section>
+
+  <section class="section" id="install">
+    <div class="section-head">
+      <div class="eyebrow">01 / INSTALL</div>
+      <h2>Up and running in minutes.</h2>
+      <p>The repository contains the Bash manager used to install, configure, test and operate the Reticulum daemon.</p>
+    </div>
+
+    <div class="grid two">
+      <article class="card terminal">
+        <div class="terminal-top"><i></i><i></i><i></i><span>ubuntu</span></div>
+        <pre><code>git clone https://github.com/kxyznew/reticulum-all-in-one.git
+cd reticulum-all-in-one
+chmod +x reticulum-all.sh
+./reticulum-all.sh
+
+# Select:
+# 1) Full install + configure</code></pre>
+      </article>
+
+      <article class="card">
+        <h3>What it configures</h3>
+        <pre class="config"><code>[[Parallel Public TCP]]
+type = TCPClientInterface
+enabled = Yes
+target_host = rns1.buildwithparallel.com
+target_port = 4242</code></pre>
+        <p class="muted">The launcher creates a TCP client interface. It does not expose your WSL machine as a public Reticulum TCP server.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="tools">
+    <div class="section-head">
+      <div class="eyebrow">02 / CONTROL</div>
+      <h2>One launcher. The essentials.</h2>
+    </div>
+
+    <div class="grid three">
+      <article class="card"><span class="num">01</span><h3>Install & Update</h3><p>Creates an isolated Python environment and installs/updates RNS.</p></article>
+      <article class="card"><span class="num">02</span><h3>Configure</h3><p>Builds the Reticulum configuration and keeps timestamped backups.</p></article>
+      <article class="card"><span class="num">03</span><h3>Connectivity</h3><p>Tests reachability of the Parallel TCP endpoint before starting the daemon.</p></article>
+      <article class="card"><span class="num">04</span><h3>Status</h3><p>Runs Reticulum status tooling and shows the configured interface.</p></article>
+      <article class="card"><span class="num">05</span><h3>Paths & Probes</h3><p>Provides menu access to path lookup and destination probing.</p></article>
+      <article class="card"><span class="num">06</span><h3>Logs</h3><p>Shows recent daemon output for troubleshooting connectivity and startup.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div class="eyebrow">03 / SCREENSHOT</div>
+      <h2>Successful first connection.</h2>
+    </div>
+    <div class="shot card">
+      <img src="assets/reticulum-install.png" alt="Ubuntu terminal showing Reticulum installation and successful TCP reachability test">
+    </div>
+  </section>
+
+  <section class="section" id="resources">
+    <div class="section-head">
+      <div class="eyebrow">04 / ECOSYSTEM</div>
+      <h2>Reticulum resources.</h2>
+    </div>
+    <div class="resources">
+      <a href="https://rmap.world/" target="_blank" rel="noopener"><b>Reticulum Map</b><span>rmap.world ↗</span></a>
+      <a href="https://github.com/buildwithparallel" target="_blank" rel="noopener"><b>Parallel / CrossTalk</b><span>GitHub ↗</span></a>
+      <a href="https://columba.network/" target="_blank" rel="noopener"><b>Columba</b><span>Android Reticulum ↗</span></a>
+      <a href="https://ratspeak.org/" target="_blank" rel="noopener"><b>RatSpeak</b><span>Reticulum communications ↗</span></a>
+      <a href="https://buildwithparallel.com/" target="_blank" rel="noopener"><b>Build With Parallel</b><span>Network project ↗</span></a>
+      <a href="https://github.com/markqvist/Reticulum" target="_blank" rel="noopener"><b>Reticulum</b><span>Upstream project ↗</span></a>
+    </div>
+  </section>
+
+  <section class="section notice">
+    <div class="eyebrow">NETWORK NOTE</div>
+    <h2>Connectivity is not anonymity.</h2>
+    <p>A public TCP entry point provides a way into the Reticulum network. Do not treat the endpoint as an anonymity service, VPN or Tor replacement. Only connect to networks and destinations you are authorized to use.</p>
+  </section>
+</main>
+
+<footer>
+  <span>© KXYZ / Reticulum All-in-One</span>
+  <span><a href="https://github.com/kxyznew" target="_blank" rel="noopener">@kxyznew ↗</a></span>
+</footer>
+
+<script>
+function copyText(text, button) {
+  navigator.clipboard.writeText(text).then(() => {
+    const old = button.textContent;
+    button.textContent = "Copied";
+    setTimeout(() => button.textContent = old, 1200);
+  });
+}
+</script>
+</body>
+</html>
